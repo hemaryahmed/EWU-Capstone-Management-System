@@ -4,10 +4,10 @@ A relational database system with a PHP web application for managing the CSE400 
 
 The system stores students, capstone groups, supervisors, the three capstone phases, supervisor and board marks, supervisor meetings and the documents each group submits. The main capstone rules are enforced by the database itself through constraints, triggers and a stored procedure, so an invalid operation is rejected no matter where it comes from.
 
-![MySQL](https://img.shields.io/badge/MySQL%20%2F%20MariaDB-10.11-4479A1?logo=mysql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-MariaDB_10.11-4479A1?logo=mysql&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-8-777BB4?logo=php&logoColor=white)
-![XAMPP](https://img.shields.io/badge/XAMPP-Apache%20%2B%20MySQL-FB7A24?logo=xampp&logoColor=white)
-![Course](https://img.shields.io/badge/Course-CSE302%20Database%20Systems-1f3a6e)
+![XAMPP](https://img.shields.io/badge/XAMPP-Apache_and_MySQL-FB7A24?logo=xampp&logoColor=white)
+![Course](https://img.shields.io/badge/Course-CSE302_Database_Systems-1F3A6E)
 
 ---
 
@@ -286,5 +286,5 @@ All other faculty members in the sample data can also log in as supervisors.
 
 ## Author
 
-**Hemary Ahmed**
-Department of Computer Science and Engineering, East West University
+**Hemary Ahmed**<br>
+Department of Computer Science and Engineering, East West University<br>
