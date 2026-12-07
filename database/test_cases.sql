@@ -1,6 +1,5 @@
 -- =====================================================================
--- Test cases. Run AFTER capstone_db.sql, one test at a time
--- (phpMyAdmin > capstone_db > SQL tab > paste one test > Go)
+-- Test cases
 -- =====================================================================
 USE capstone_db;
 
@@ -39,3 +38,7 @@ INSERT INTO evaluation (faculty_id, group_id, phase_code, evaluator_type, marks)
 VALUES (6, 5, 'CSE400A', 'SUPERVISOR', 75);
 CALL sp_calculate_result(5, 'CSE400A');
 SELECT * FROM group_phase WHERE group_id = 5;
+
+-- T8  PRIMARY KEY: the same group cannot be enrolled twice in the same phase
+-- EXPECTED: ERROR  Duplicate entry '5-CSE400A' for key 'PRIMARY'
+INSERT INTO group_phase (group_id, phase_code, semester) VALUES (5, 'CSE400A', 'Spring 2027');
