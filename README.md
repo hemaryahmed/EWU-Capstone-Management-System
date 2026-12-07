@@ -288,3 +288,4 @@ All other faculty members in the sample data can also log in as supervisors.
 
 **Hemary Ahmed**<br>
 Department of Computer Science and Engineering, East West University<br>
+CSE302 Database Systems, Fall 2026
